@@ -6,6 +6,7 @@ Main Tasks:
 * Integrate ToF and Color Sensor using as few components possible. Preferably STM32 boards.
 * Basic Premise: Use the low power Color Sensor to ‘wake up’ ToF to obtain greater information on targets. Integrate several units of sensors using BLE mesh.
 
+
 Definitions:
 * MCU- microcontroller unit, i.e., microprocessor
 * ToF- time of flight, senses proximity of an object to the sensor.
@@ -18,15 +19,15 @@ Definitions:
 
  
 Navigating The Design Lab Website:
-Will only cover parts of the website that the URP students are concerned about.
-Wiki
-Where you can access “How To” instructions and contact information from previous teams.
-Forum
-Discussion board for previous teams. May be difficult to filter out key information.
-Important threads: “Background Info”, “Project Management”, “Design”
-Repository
-Check out “tags” folder for old project versions.
-The “working” folder is where active files are, the ones you need to be concerned about. 
+  Will only cover parts of the website that the URP students are concerned about.
+1. Wiki
+ Where you can access “How To” instructions and contact information from previous teams.
+2. Forum
+ Discussion board for previous teams. May be difficult to filter out key information.
+ Important threads: “Background Info”, “Project Management”, “Design”
+3. Repository
+ Check out “tags” folder for old project versions.
+ The “working” folder is where active files are, the ones you need to be concerned about. 
 
  
  
