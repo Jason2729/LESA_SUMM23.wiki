@@ -7,14 +7,14 @@ Main Tasks:
 * Basic Premise: Use the low power Color Sensor to ‘wake up’ ToF to obtain greater information on targets. Integrate several units of sensors using BLE mesh.
 
 Definitions:
-MCU- microcontroller unit, i.e., microprocessor
-ToF- time of flight, senses proximity of an object to the sensor.
-L5- VL53L5CX ToF sensor, the first model used for the ToF project.
-L8- VL53L8CX ToF sensor, the summer team is to replace the L5 with this newer model.
-STM32- series of MCUs, powerful and flexible.
-ESP32- series of MCUs, have wireless capabilities.
-BLE Mesh- low energy Bluetooth network, allow for multiple device communication.
-MYSQL- database service used to create a central server for wireless communication.
+> MCU- microcontroller unit, i.e., microprocessor
+> ToF- time of flight, senses proximity of an object to the sensor.
+> L5- VL53L5CX ToF sensor, the first model used for the ToF project.
+> L8- VL53L8CX ToF sensor, the summer team is to replace the L5 with this newer model.
+> STM32- series of MCUs, powerful and flexible.
+> ESP32- series of MCUs, have wireless capabilities.
+> BLE Mesh- low energy Bluetooth network, allow for multiple device communication.
+> MYSQL- database service used to create a central server for wireless communication.
 
  
 Navigating The Design Lab Website:
